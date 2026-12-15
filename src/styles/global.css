@@ -1,0 +1,28 @@
+:root {
+
+    --color-primary: #C65336;
+    --color-flor: #E98265;
+    --color-areia: #F3EEDC;
+    --color-sol: #E8B66F;
+    --color-sombra: #292925;
+
+
+    --font-title: "Katibeh", serif;
+    --font-body: "Inter", sans-serif;
+
+
+    --font-size-h1: 96px;
+    --font-size-h2: 86px;
+    --font-size-h3: 76px;
+    --font-size-h4: 64px;
+    --font-size-h5: 53px;
+    --font-size-h6: 40px;
+    --font-size-body: 18px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
